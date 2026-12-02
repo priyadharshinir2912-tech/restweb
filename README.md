@@ -1,5 +1,5 @@
 # Ex.07 Restaurant Website
-## Date:
+## Date:02/12/2026
 
 ## AIM:
 To develop a static Restaurant website to display the food items and services provided by them.
@@ -101,7 +101,8 @@ Publish the website in the given URL.
 ![alt text](<Screenshot 2026-12-02 225039-1.png>)
 ![alt text](<Screenshot 2026-12-02 225108.png>)
 ![alt text](<Screenshot 2026-12-02 225210.png>)
-![alt text](<Screenshot 2026-12-02 230548.png>)
+<img width="1827" height="892" alt="Screenshot 2026-12-02 232543" src="https://github.com/user-attachments/assets/348fe642-7300-45af-adbb-53bb1b2315b8" />
+
 
 ## RESULT:
 The program for designing software company website using HTML and CSS is completed successfully.
